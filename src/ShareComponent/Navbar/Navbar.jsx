@@ -113,7 +113,6 @@ const Navbar = () => {
 
         {/* Logo */}
         <a
-          href="#home"
           className="btn btn-ghost text-2xl md:text-4xl font-bold text-primary"
         >
           OUYI
@@ -130,7 +129,6 @@ const Navbar = () => {
       {/* Right Side CTA */}
       <div className="navbar-end">
         <a
-          href="#quote"
           className="btn btn-primary rounded-full font-semibold md:px-6 hover:scale-105 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
         >
           Free Quote
